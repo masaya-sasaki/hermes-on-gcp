@@ -1,0 +1,10 @@
+# terraform.tfvars.example
+# Copy to terraform.tfvars and fill in. Keep terraform.tfvars out of git.
+
+project_id   = "your-project-id"
+region       = "us-central1"
+zone         = "us-central1-a"
+machine_type = "e2-small"
+
+# Your Google account, in IAM member format (note the "user:" prefix):
+iap_user = "user:you@example.com"

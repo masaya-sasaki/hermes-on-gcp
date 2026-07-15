@@ -1,0 +1,7 @@
+# terraform.tfvars.example
+# Copy to terraform.tfvars and fill in your values.
+# Add terraform.tfvars to .gitignore — keep your project-specific values
+# out of version control.
+
+project_id        = "your-project-id"
+region            = "us-central1"

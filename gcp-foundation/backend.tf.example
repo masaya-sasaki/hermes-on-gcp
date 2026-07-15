@@ -1,0 +1,15 @@
+# backend.tf
+# Stores Terraform state in the GCS bucket you created in the bootstrap step.
+#
+# IMPORTANT: the backend block is evaluated BEFORE variables are available,
+# so the bucket name MUST be a literal string here — you cannot use
+# var.something. Replace the placeholder below with your real bucket name.
+# (Alternatively, leave it out and pass `-backend-config="bucket=..."` to
+# `terraform init`.)
+
+terraform {
+  backend "gcs" {
+    bucket = "your-project-id-tfstate" # e.g. "your-project-id-tfstate"
+    prefix = "foundation"                     # path-like namespace for this project's state
+  }
+}

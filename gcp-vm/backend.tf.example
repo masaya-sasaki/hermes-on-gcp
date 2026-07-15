@@ -1,0 +1,12 @@
+# backend.tf
+# Reuses the SAME hardened state bucket from hour 1, but under a different
+# prefix so this stack's state is kept separate from the foundation stack.
+# Different prefix = independent state file = destroying one stack never
+# touches the other.
+
+terraform {
+  backend "gcs" {
+    bucket = "your-project-id-tfstate" # same bucket as hour 1, e.g. "your-project-id-tfstate"
+    prefix = "vm"                             # hour 1 used "foundation"; this stack uses "vm"
+  }
+}
