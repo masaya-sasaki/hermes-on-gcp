@@ -4,7 +4,7 @@ A self-hosted [Hermes Agent](https://github.com/NousResearch/hermes-agent) runni
 hardened, least-privilege GCP VM — provisioned entirely with Terraform, with its memory
 on a persistent disk that survives every rebuild.
 
-No public IP. SSH only through IAP. Model provider is Gemini. Built as a safe, isolated
+No public IP. SSH only through IAP. Multi-model via OpenRouter. Built as a safe, isolated
 space to experiment with agent infrastructure without running anything on bare metal.
 
 ## Structure
